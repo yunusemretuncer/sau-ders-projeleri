@@ -1,0 +1,26 @@
+# Derleme çıktıları
+**/bin/*
+**/lib/*
+!**/bin/.gitkeep
+!**/lib/.gitkeep
+obj/
+out/
+programlama-dilleri/sehir-simulasyonu-c/sehir
+*.o
+*.exe
+*.class
+*.dll
+*.pdb
+
+# IDE
+.vs/
+.vscode/
+.idea/
+.settings/
+.classpath
+.project
+*.user
+*.suo
+
+# Gizli bilgiler
+.env

@@ -1,0 +1,4 @@
+Ahmet#25#8500#A
+Mehmet#40#4000#A
+Ayse#32#6000#B
+Fatma#29#3000#C
